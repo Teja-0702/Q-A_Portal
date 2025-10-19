@@ -1,0 +1,97 @@
+/* .main-container{
+    height:100vh;
+    width: 80vw;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    flex: 1;
+    justify-content: center;
+    padding: 10px 0;
+    background: #ffffff;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
+    /* overflow-y: auto; */
+    /* scrollbar-width: none;
+    position: relative;
+    overflow-y: auto;
+    background-color: pink;
+    margin-top: 10vh; */
+/* }  */
+.user-msg{
+    font-size: large;
+}
+/* .post-btn{
+    height:2rem;
+    width:6rem;
+    background-color: #CA1F26;
+    color: white;
+    border:none;
+    border-radius: 0.5rem;
+    display: flex;
+    padding: 5px 15px;
+    justify-content: space-around;
+    align-items: center;
+    font-size: 1rem;
+    position: fixed;
+    top:7rem;
+    right: 7rem;
+} */
+.filter {
+  appearance: none;
+  -webkit-appearance: none;
+  width: 20px;
+  height: 20px;
+  border: 2px solid #CA1F26;
+  border-radius: 4px;
+  cursor: pointer;
+  position: relative;
+  outline: none;
+  transition: all 0.2s ease;
+  background: white;
+}
+
+/* Style when checked */
+.filter:checked {
+  background: #CA1F26;
+  border-color: #CA1F26;
+}
+
+/* Add checkmark icon when checked */
+.filter:checked::after {
+  content: '✓';
+  position: absolute;
+  color: white;
+  font-size: 14px;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-weight: bold;
+}
+
+/* Hover effect */
+.filter:hover {
+  border-color: #CA1F26;
+}
+
+.filter:checked:hover {
+  background: #CA1F26;
+  border-color: #CA1F26;
+}
+
+/* Label styling */
+label[for="filter"] {
+  font-weight: 500;
+  color: #333;
+  cursor: pointer;
+  user-select: none;
+  transition: color 0.2s;
+}
+
+label[for="filter"]:hover {
+  color: #CA1F26;
+}
+
+/* Optional: Focus ring for accessibility */
+.filter:focus {
+  box-shadow: 0 0 0 3px rgba(0, 123, 255, 0.25);
+}

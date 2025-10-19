@@ -1,0 +1,33 @@
+
+<div  class="answer-item">
+  <!-- {{currUser!=null && currUser.role && answer.user!=null}} -->
+      <div class="answer-meta">
+        <span class="answer-author">{{answer.user==null?'Anonymous user':answer.user.name }}</span>
+        <span class="answer-email" *ngIf="answer.user!=null">{{answer.user.email }}</span>
+      </div>
+
+      <div class="answer-content">
+        <div *ngIf="!isEditingAnswer" class="question-text">
+          {{ answer?.content }}
+        </div>
+
+        <!-- EDIT MODE -->
+        <div *ngIf="isEditingAnswer" #AnswerContent contenteditable=true [innerHTML]="answer?.content"
+          class="question-editable question-text" (keydown.enter)="$event.preventDefault()"></div>
+
+        <!-- Save / Cancel Buttons (only visible during edit) -->
+        <div class="edit-actions" *ngIf="isEditingAnswer">
+          <button (click)="saveAnswerEdit(answer)">Save</button>
+          <button (click)="cancelAnswerEdit()">Cancel</button>
+        </div>
+      </div>
+      <!-- {{ currUser && (currUser.role=='Admin' || currUser.id==answer.user.id)}} -->
+        <!-- {{ currUser && currUser.id }}{{answer.user.id}} -->
+      @if( currUser  && (currUser.role==UserRole.Admin || (answer.user!=null && currUser.id==answer.user.id))){
+      <div class="answer-actions">
+        <button (click)="deleteAnswer(answer.id)">Delete</button>
+        <button (click)="startAnswerEdit()">Edit</button>
+        <button>More</button>
+      </div>
+      }
+    </div>

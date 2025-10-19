@@ -1,0 +1,14 @@
+<div class="users-list-container">
+    
+    <ng-container *ngFor="let user of users">
+        <div *ngIf="currUser && user.id!=currUser.id">
+        <div>
+            <p>{{user.name}}</p>
+            <p>{{user.email}}</p>
+            <p><strong>Role:</strong>{{UserRole[user.role]}}</p>
+        </div>
+        <button (click)="deleteUser(user.id)">Delete</button>
+    </div>
+    </ng-container>
+    
+</div>

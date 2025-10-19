@@ -1,0 +1,38 @@
+
+
+<div class="form-container">
+  <h2>Ask a Question</h2>
+
+  <form #questionForm="ngForm" (ngSubmit)="onSubmit(questionForm)" novalidate>
+    <div class="form-group">
+      <label for="content">What's your question? *</label>
+      <textarea
+        id="content"
+        name="content"
+        [(ngModel)]="content"
+        #contentInput="ngModel"
+        required
+        minlength="10"
+        maxlength="50"
+        class="form-control"
+        rows="5"
+        placeholder="Describe your problem clearly so others can help..."
+        [class.invalid]="contentInput.invalid && contentInput.touched"
+      ></textarea>
+
+      <div class="error-message" *ngIf="contentInput.invalid && contentInput.touched">
+        <span *ngIf="contentInput.errors?.['required']">Please enter your question.</span>
+        <span *ngIf="contentInput.errors?.['minlength']">Your question must be at least 10 characters long.</span>
+        <span *ngIf="contentInput.errors?.['maxlength']">Your question cannot exceed 500 characters.</span>
+      </div>
+    </div>
+
+    <button
+      type="submit"
+      class="submit-btn"
+      [disabled]="questionForm.invalid"
+    >
+      Post Question
+    </button>
+  </form>
+</div>

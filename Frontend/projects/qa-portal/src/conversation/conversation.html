@@ -1,0 +1,106 @@
+<div class="conversation-container">
+  <!-- {{currUser && currUser| json}} -->
+  <!-- Trash Icon Button with Tooltip -->
+
+  <!-- {{isLogged}} -->
+  <!-- @if(isLogged){ -->
+  <button class="end-conversation-btn" (click)="ToggleConversation()"
+    *ngIf="currUser && currUser.role==UserRole.Admin">{{isOpen?"End Conversation":"Start Conversation"}}</button>
+
+  <ng-content *ngIf="currUser && (currUser.role==UserRole.Admin || (question.user!=null && currUser.id==question.user.id))">
+
+    <button class="delete-conversation-btn" aria-label="End the conversation">
+      <i class="fa-solid fa-trash " (click)="deleteQuestion(question.id)"></i>
+      <!-- <span class="tooltip">End the conversation</span> -->
+    </button>
+    <i class="fa-solid fa-pen edit-question" (click)="startQuestionEdit()" *ngIf="isOpen"></i>
+
+  </ng-content>
+  <!-- {{question.user==null}} -->
+  <div class="conversation-header">
+    <div class="avatar">{{question.user==null?"Anonymous user":question.user.name }}</div>
+    <div class="user-info">
+      <h4 class="user-name">{{question.user==null?"Anonymous user": question.user.name }}</h4>
+      <p class="user-email">{{question.user && question.user.email }}</p>
+    </div>
+  </div>
+
+  <div class="conversation-question">
+    <h3>Question:</h3>
+    <!-- READ MODE -->
+    <div *ngIf="!isEditingQuestion" class="question-text">
+      <p>{{question.content }}</p>
+    </div>
+
+    <!-- EDIT MODE -->
+    <div *ngIf="isEditingQuestion" #questionContent contenteditable=true [innerHTML]="question.content"
+      class="question-editable question-text" (blur)="saveQuestionEdit()" (keydown.enter)="$event.preventDefault()">
+    </div>
+
+    <!-- Save / Cancel Buttons (only visible during edit) -->
+    <div class="edit-actions" *ngIf="isEditingQuestion">
+      <button (click)="saveQuestionEdit()">Save</button>
+      <button (click)="cancelQuestionEdit()">Cancel</button>
+    </div>
+  </div>
+
+  @if(isLogged){
+  <div class="answers-container">
+    <div *ngIf="answers?.length === 0" class="no-answers">
+      <p style="text-align: center; color: #888; font-style: italic; padding: 2rem 0;">
+        Be the first to answer this question.
+      </p>
+    </div>
+    <ng-container *ngFor="let ans of answers">
+      <app-answer-component [answer]="ans" [questionId]="question.id"
+        (messageEvent)="onMessageReceived($event)"></app-answer-component>
+    </ng-container>
+  </div>
+  <form *ngIf="currUser && currUser.isContributor" class="conversation-input" [class.disabled-container]="!isOpen"
+    #answerForm="ngForm" (ngSubmit)="postAnswer(answerForm)">
+
+    <textarea placeholder="Write an answer..." name="content" [(ngModel)]="content" #contentCtrl="ngModel"
+      minlength="10" maxlength="100" [class.invalid]="contentCtrl.invalid && contentCtrl.touched">
+  </textarea>
+
+    <!-- Error messages -->
+    <div *ngIf="contentCtrl.invalid && contentCtrl.touched" class="validation-error">
+      <small *ngIf="contentCtrl.errors?.['required']">
+        Answer cannot be empty.
+      </small>
+      <small *ngIf="contentCtrl.errors?.['minlength']">
+        Answer must be at least 10 characters long.
+      </small>
+    </div>
+
+    <button type="submit" [disabled]="answerForm.invalid || !isOpen">
+      Post Answer
+    </button>
+  </form>
+  }
+
+
+  <!-- }@else{
+  <ng-content *ngIf="currUser && (currUser.role=='Admin' || currUser.id==question.user.id)">
+    <button class="end-conversation-btn" aria-label="End the conversation">
+      <i class="fa-solid fa-trash "></i>
+      <span class="tooltip">End the conversation</span>
+    </button>
+    <i class="fa-solid fa-pen edit-question"></i>
+  </ng-content>
+  <div class="conversation-header">
+    <div class="avatar">{{ question.user.name }}</div>
+    <div class="user-info">
+      <h4 class="user-name">{{ question.user.name }}</h4>
+      <p class="user-email">{{ question.user.email }}</p>
+    </div>
+  </div>
+
+  <div class="conversation-question">
+    <h3>Question:</h3>
+    <p>{{ question.content }}</p>
+  </div>
+
+ 
+  } -->
+</div>

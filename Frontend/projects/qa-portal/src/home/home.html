@@ -1,0 +1,15 @@
+<!-- <app-login></app-login> -->
+<!-- <app-signup></app-signup> -->
+
+<!-- <button routerLink="/login">Login</button> -->
+<div class="home-container">
+   <app-header class="header"></app-header>
+   <div class="content">
+      <button class="post-btn" *ngIf="currUser!=null && currUser.isContributor" type="button" routerLink="create" (click)="clicked()">
+         <i class="fa-solid fa-plus"></i>
+         <span>Post</span>
+      </button>
+      <router-outlet></router-outlet>
+      <!-- <app-main class ="main"></app-main> -->
+   </div>
+</div>

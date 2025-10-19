@@ -1,0 +1,95 @@
+/* Gray theme for login component */
+body {
+    background: linear-gradient(135deg, #ece9e6 0%, #b3b3b3 100%);
+    min-height: 100vh;
+    margin: 0;
+}
+
+.login-container {
+    max-width: 370px;
+    margin: 80px auto;
+    padding: 36px 28px 24px 28px;
+    background: #f5f5f5;
+    border-radius: 14px;
+    box-shadow: 0 8px 32px 0 rgba(80,80,80,0.10);
+    font-family: 'Segoe UI', Arial, sans-serif;
+    color: #222;
+    border:2px solid #f6a2a5;
+}
+
+.login-container form div {
+    margin-bottom: 22px;
+}
+
+.login-container label {
+    display: block;
+    margin-bottom: 7px;
+    font-weight: 600;
+    color: #444;
+    letter-spacing: 0.5px;
+}
+
+.login-container input[type="email"],
+.login-container input[type="password"] {
+    width: 90%;
+    padding: 10px 12px;
+    border: 1px solid #bbb;
+    border-radius: 6px;
+    font-size: 16px;
+    background: white;
+    color: #222;
+    margin-bottom: 2px;
+    transition: border-color 0.2s, background 0.2s;
+}
+
+.login-container input:focus {
+    border-color: #888;
+    background: #fff;
+    outline: none;
+}
+
+.login-container button[type="submit"] {
+    width: 100%;
+    padding: 12px;
+    background: linear-gradient(90deg, #888 60%, #b3b3b3 100%);
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    font-size: 17px;
+    font-weight: 700;
+    cursor: pointer;
+    letter-spacing: 1px;
+    box-shadow: 0 2px 8px rgba(136,136,136,0.10);
+    transition: background 0.2s, box-shadow 0.2s;
+}
+
+.login-container button[type="submit"]:disabled {
+    background: #ccc;
+    color: #888;
+    cursor: not-allowed;
+    box-shadow: none;
+}
+
+.login-container [style="color:red;"] {
+    font-size: 13px;
+    margin-top: 4px;
+    color: #d7263d !important;
+}
+
+.signup-link {
+    text-align: center;
+    margin-top: 22px;
+}
+
+.signup-link a {
+    color: #888;
+    text-decoration: none;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    transition: color 0.2s, text-decoration 0.2s;
+}
+
+.signup-link a:hover {
+    color: #222;
+    text-decoration: underline;
+}

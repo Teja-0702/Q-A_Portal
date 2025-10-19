@@ -1,0 +1,38 @@
+<div class="users-with-role-approvals">
+    @if(usersWithContributionStatus && usersWithContributionStatus.length==0){
+    <p class="no-requests">No requests available</p>
+    }@else{
+    <p>Users with Contribution Rights</p>
+
+    <ng-container *ngFor="let user of usersWithContributionStatus">
+        @if(user.contributionRightsStatus==RequestStatus.Pending){
+
+        <div class="user-card">
+            <div class="user-details">
+
+                <p>{{user.name}}</p>
+                <p class="user-email">{{user.email}}</p>
+                <p><b>Role:</b>{{UserRole[user.role]}}</p>
+                <p><b>Contribution Status:</b>{{RequestStatus[user.contributionRightsStatus]}}</p>
+            </div>
+            <div class="approval-btns">
+                <button class="approve-btn approval-btn" (click)="approve(user)">Approve</button>
+                <button class="reject-btn approval-btn" (click)="reject(user)">Reject</button>
+            </div>
+        </div>
+        }@else{
+        <div class="user-card">
+            <div class="user-details">
+                <p>{{user.name}}</p>
+                <p class="user-email">{{user.email}}</p>
+                <p><b>Role:</b>{{UserRole[user.role]}}</p>
+                <p><b>Contribution Status:</b>{{RequestStatus[user.contributionRightsStatus]}}</p>
+            </div>
+            <div class="approval-btns">
+                <button class="reject-btn approval-btn" (click)="revoke(user)">Revoke</button>
+            </div>
+        </div>
+        }
+    </ng-container>
+    }
+</div>

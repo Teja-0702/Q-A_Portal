@@ -1,0 +1,30 @@
+<div class="answer-item">
+    <!-- {{currUser!=null && currUser.role && answer.user!=null}} -->
+    <div class="answer-meta">
+                <span><strong>Question:</strong>{{answer.question.content}}</span>
+            </div>
+
+    <div class="answer-content">
+        <div *ngIf="!isEditingAnswer" class="question-text">
+           <strong>Your response:</strong> {{ answer?.content }}
+        </div>
+
+        <!-- EDIT MODE -->
+        <div *ngIf="isEditingAnswer" #AnswerContent contenteditable=true [innerHTML]="answer?.content"
+            class="question-editable question-text" (keydown.enter)="$event.preventDefault()"></div>
+
+        <!-- Save / Cancel Buttons (only visible during edit) -->
+        <div class="edit-actions" *ngIf="isEditingAnswer">
+            <button (click)="saveAnswerEdit()">Save</button>
+            <button (click)="cancelAnswerEdit()">Cancel</button>
+        </div>
+    </div>
+    <!-- {{ currUser && (currUser.role=='Admin' || currUser.id==answer.user.id)}} -->
+    <!-- {{ currUser && currUser.id }}{{answer.user.id}} -->
+
+    <div class="answer-actions">
+        <button (click)="deleteAnswer(answer.id)">Delete</button>
+        <button (click)="startAnswerEdit()">Edit</button>
+    </div>
+
+</div>

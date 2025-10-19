@@ -1,0 +1,12 @@
+@Backend.Presentation_HostAddress = http://localhost:5286
+
+# GET {{@Backend.Presentation_HostAddress}}/weatherforecast/
+# Accept: application/json
+
+###
+GET http://localhost:5286/api/Answer/2
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJodHRwOi8vc2NoZW1hcy54bWxzb2FwLm9yZy93cy8yMDA1LzA1L2lkZW50aXR5L2NsYWltcy9uYW1laWRlbnRpZmllciI6IjEiLCJodHRwOi8vc2NoZW1hcy5taWNyb3NvZnQuY29tL3dzLzIwMDgvMDYvaWRlbnRpdHkvY2xhaW1zL3JvbGUiOiJBZG1pbiIsIklzQ29udHJpYnV0b3IiOiJUcnVlIn0.DA0Y2y5dND213ToE33lr07xIffGoWEBAh8-WhXjDFLo
+
+
+
+

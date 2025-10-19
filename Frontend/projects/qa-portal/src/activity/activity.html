@@ -1,0 +1,6 @@
+<div class="container">
+    <p class="user-msg" *ngIf="answers.length==0">No Responses found</p>
+    <div *ngFor="let answer of answers">
+       <app-curr-user-answer [answer]="answer" (messageEvent)="onMessageReceived($event)"></app-curr-user-answer>
+    </div>
+</div>

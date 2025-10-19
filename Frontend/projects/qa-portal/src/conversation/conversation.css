@@ -1,0 +1,367 @@
+.conversation-container {
+  position: relative;
+  /* height:30rem;  */
+  min-width: 40rem;
+  margin: 2rem auto;
+  padding: 1.5rem;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  background-color: #fff;
+  border-radius: 8px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+  border: 1px solid #e1e1e1;
+  /* overflow-y: auto; */
+}
+.conversation-header {
+  display: flex;
+  align-items: center;
+  margin-bottom: 1.25rem;
+  padding-bottom: 0.75rem;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.conversation-header .avatar {
+  width: 2.5rem;
+  height: 2.5rem;
+  border-radius: 50%;
+  background-color: #e0e0e0;
+  margin-right: 12px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #666;
+  font-weight: 600;
+  font-size: 16px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.conversation-header .user-info {
+  flex: 1;
+}
+
+.conversation-header .user-name {
+  font-weight: 600;
+  color: #1c1c1c;
+  margin: 0;
+  font-size: 16px;
+}
+
+.conversation-header .user-email {
+  color: #666;
+  font-size: 14px;
+  margin: 0.25rem 0 0 0;
+}
+
+.conversation-question {
+  margin-bottom: 1.75rem;
+}
+
+.conversation-question h3 {
+  color: #1c1c1c;
+  font-weight: 600;
+  font-size: 18px;
+  margin-bottom: 0.75rem;
+  display: flex;
+  align-items: center;
+}
+
+.conversation-question h3::before {
+  content: "❓";
+  margin-right: 8px;
+  font-size: 20px;
+}
+
+.conversation-question p {
+  font-size: 16px;
+  line-height: 1.6;
+  color: #333;
+  margin: 0;
+  white-space: pre-wrap;
+}
+
+.conversation-answers {
+  margin-bottom: 1.5rem;
+}
+
+.question-text{
+    width:100%;
+}
+
+.question-editable{
+    height:4rem;
+    width:40rem;
+    overflow: auto;
+}
+
+/* .answer-item {
+  background-color: #f9f9f9;
+  border-radius: 6px;
+  padding: 1.25rem;
+  margin-bottom: 1rem;
+  border-left: 4px solid #dfe1e6;
+  position: relative;
+  width:40rem;
+}
+
+.answer-item:before {
+  position: absolute;
+  top: 12px;
+  left: -10px;
+  font-size: 24px;
+  color: #a0a0a0;
+}
+
+.answer-meta {
+  display: flex;
+  align-items: center;
+  color: #666;
+  font-size: 13px;
+  margin-bottom: 0.75rem;
+}
+
+.answer-meta .answer-author {
+  font-weight: 600;
+  margin-right: 0.5rem;
+}
+
+.answer-meta .answer-date {
+  margin-left: 0.5rem;
+}
+
+.answer-content {
+  font-size: 15px;
+  line-height: 1.7;
+  color: #333;
+  margin-bottom: 1rem;
+}
+
+.answer-actions {
+  display: flex;
+  gap: 1.5rem;
+  font-size: 13px;
+}
+
+.answer-actions button {
+  background: none;
+  border: none;
+  color: #555;
+  cursor: pointer;
+  padding: 0;
+  font-family: inherit;
+  text-align: left;
+}
+
+.answer-actions button:hover {
+  color: #0066cc;
+}
+ */
+
+.conversation-input {
+  border-top: 1px solid #e1e1e1;
+  padding-top: 1.5rem;
+}
+
+.conversation-input textarea {
+  width: 100%;
+  min-height:9rem;
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-family: inherit;
+  font-size: 15px;
+  line-height: 1.6;
+  resize: vertical;
+  margin-bottom: 1rem;
+  transition: border-color 0.2s;
+}
+
+.conversation-input textarea:focus {
+  outline: none;
+  border-color: #0066cc;
+  box-shadow: 0 0 0 2px rgba(0, 102, 204, 0.1);
+}
+
+.conversation-input button {
+  background-color: #0066cc;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  padding: 10px 18px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.conversation-input button:hover {
+  background-color: #0055b3;
+}
+
+/* Quora-style "More Answers" link */
+.conversation-answers .more-answers {
+  text-align: center;
+  margin: 1.5rem 0;
+}
+
+.conversation-answers .more-answers a {
+  color: #0066cc;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.conversation-answers .more-answers a:hover {
+  text-decoration: underline;
+}
+
+.delete-conversation-btn {
+  position: absolute;
+  top: 0.5rem;
+  right: 1rem;
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: #999;
+  font-size: 18px;
+  padding: 6px;
+  border-radius: 50%;
+  width: 36px;
+  height: 36px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 0.2s, color 0.2s;
+  z-index: 10;
+}
+
+.delete-conversation-btn:hover {
+  background-color: #f5f5f5;
+  color: #d32f2f; /* Material red for delete */
+}
+
+.end-conversation-btn{
+    height:2rem;
+    width: 12rem;
+    border-radius: 5px;
+    border:none;
+    background-color: #d32f2f;
+    color: white;
+    margin-bottom:1rem;
+}
+.question-opts{
+    height: 4rem;
+    width:60%;
+}
+.disabled-container{
+    pointer-events: none;
+    opacity: 0.6;
+    user-select: none;
+}
+/* Style for invalid textarea */
+textarea.invalid {
+  border-color: #dc3545;
+  box-shadow: 0 0 0 2px rgba(220, 53, 69, 0.25);
+}
+
+/* Validation error message */
+.validation-error {
+  color: #dc3545;
+  font-size: 14px;
+  margin-top: 4px;
+  padding: 4px 0;
+}
+
+.validation-error small {
+  display: block;
+}
+
+/* Button and textarea base styles */
+textarea {
+  width: 100%;
+  padding: 12px;
+  border: 2px solid #ddd;
+  border-radius: 8px;
+  font-size: 16px;
+  resize: vertical;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+textarea:focus {
+  outline: none;
+  border-color: #007bff;
+  box-shadow: 0 0 0 2px rgba(0, 123, 255, 0.25);
+}
+
+button {
+  margin-top: 10px;
+  padding: 10px 20px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+button:hover:not(:disabled) {
+  background-color: #0056b3;
+}
+
+button:disabled {
+  background-color: #6c757d;
+  cursor: not-allowed;
+}
+
+.disabled-container {
+  opacity: 0.6;
+  pointer-events: none;
+}
+/* .end-conversation-btn .tooltip {
+  position: absolute;
+  top: -30px;
+  right: 0;
+  background-color: #333;
+  color: white;
+  padding: 6px 10px;
+  border-radius: 4px;
+  font-size: 12px;
+  white-space: nowrap;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.2s ease, visibility 0.2s ease;
+  transform: translateY(10px);
+  pointer-events: none;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+} */
+
+/* .end-conversation-btn:hover .tooltip {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+} */
+
+/* .end-conversation-btn .tooltip::after {
+  content: '';
+  position: absolute;
+  bottom: -4px;
+  right: 14px;
+  border-width: 6px 6px 0;
+  border-style: solid;
+  border-color: #333 transparent;
+} */
+.fa-solid{
+    font-size:15px;
+    color:#7e7e7e;
+}
+.edit-question{
+    position: absolute;
+    right:3rem;
+    top:1.6875rem;
+}
+
+.answers-container{
+    display: flex;
+    flex-direction: column;
+}

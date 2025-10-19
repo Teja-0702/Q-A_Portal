@@ -1,0 +1,46 @@
+<div class="profile-container" *ngIf="currUser!=null">
+    <h2>User Profile</h2>
+     @if(currUser.role==UserRole.Admin){
+        
+     }
+    <div class="profile-details">
+        <p><strong>Username:</strong> {{ currUser.name }}</p>
+        <p><strong>Email:</strong> {{ currUser.email }}</p>
+        <p><strong>Role:</strong>{{UserRole[currUser.role]}}</p>
+    </div>
+    @if(currUser.role!=UserRole.Admin){
+    <div class="role-request-section">
+        <h3>Request For Upgrades</h3>
+        <div class="request-item">
+            <button class="request-btn" [disabled]="currUser.roleApprovalStatus === RequestStatus.Pending " (click)="requestRole()">
+                Request Admin Role
+            </button>
+            <span class="request-status" [class.pending]="currUser.roleApprovalStatus === RequestStatus.Pending"
+                [class.approved]="currUser.roleApprovalStatus === RequestStatus.Approved">
+                {{ RequestStatus[currUser.roleApprovalStatus]| titlecase }}
+            </span>
+        </div>
+
+        <div class="request-item">
+            <button class="request-btn" [disabled]="currUser.contributionRightsStatus === RequestStatus.Pending || currUser.contributionRightsStatus==RequestStatus.Approved"
+                (click)="requestContributionRights()">
+                Request Contribution rights
+            </button>
+            <span class="request-status" [class.pending]="currUser.contributionRightsStatus === RequestStatus.Pending"
+                [class.approved]="currUser.contributionRightsStatus === RequestStatus.Approved">
+                {{ RequestStatus[currUser.contributionRightsStatus] | titlecase }}
+            </span>
+        </div>
+
+    </div>
+    <div class="info-message"
+        *ngIf="!currUser || (currUser.roleApprovalStatus !== RequestStatus.Pending && currUser.contributionRightsStatus !== RequestStatus.Pending)">
+        <p><em>You currently have no pending requests.</em></p>
+    </div>
+    }@else{
+        <div>
+
+        </div>
+    }
+
+</div>

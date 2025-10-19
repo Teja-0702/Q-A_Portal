@@ -1,0 +1,20 @@
+<div class="header-container">
+    <div class="container-left">
+        <a routerLink="/home" class="home "><i class="fa-solid fa-house"></i></a>
+        <a routerLink="profile" class="profile header-link" *ngIf="isLoggedIn">Profile</a>
+        <a routerLink="activity" class="profile header-link"  *ngIf="isLoggedIn">Activity</a>
+        @if(currUser && currUser.role==UserRole.Admin){
+            <a routerLink="role-approvals" class="profile header-link">RoleApprovals</a>
+            <a routerLink="contribution-approvals" class="profile header-link" >ContributionApprovals</a>
+            <a routerLink="users-list" class="profile header-link">UsersList</a>
+        }
+    </div>
+    <div class="header-right">
+        @if(isLoggedIn){
+            <a class="header-link" (click)="logout()">Logout</a>
+        }@else{
+            <a routerLink="/login" class="header-link">Login</a>
+            <a routerLink="/signup" class="header-link">Register</a>
+        }
+    </div>
+</div>

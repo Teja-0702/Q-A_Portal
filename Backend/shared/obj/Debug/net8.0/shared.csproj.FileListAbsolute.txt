@@ -1,0 +1,33 @@
+C:\Users\Tejasree.Pula\Downloads\JS assignments\.vscode\Q&A_Portal\Backend\shared\bin\Debug\net8.0\shared.deps.json
+C:\Users\Tejasree.Pula\Downloads\JS assignments\.vscode\Q&A_Portal\Backend\shared\bin\Debug\net8.0\shared.dll
+C:\Users\Tejasree.Pula\Downloads\JS assignments\.vscode\Q&A_Portal\Backend\shared\bin\Debug\net8.0\shared.pdb
+C:\Users\Tejasree.Pula\Downloads\JS assignments\.vscode\Q&A_Portal\Backend\shared\obj\Debug\net8.0\shared.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Tejasree.Pula\Downloads\JS assignments\.vscode\Q&A_Portal\Backend\shared\obj\Debug\net8.0\shared.AssemblyInfoInputs.cache
+C:\Users\Tejasree.Pula\Downloads\JS assignments\.vscode\Q&A_Portal\Backend\shared\obj\Debug\net8.0\shared.AssemblyInfo.cs
+C:\Users\Tejasree.Pula\Downloads\JS assignments\.vscode\Q&A_Portal\Backend\shared\obj\Debug\net8.0\shared.csproj.CoreCompileInputs.cache
+C:\Users\Tejasree.Pula\Downloads\JS assignments\.vscode\Q&A_Portal\Backend\shared\obj\Debug\net8.0\shared.dll
+C:\Users\Tejasree.Pula\Downloads\JS assignments\.vscode\Q&A_Portal\Backend\shared\obj\Debug\net8.0\refint\shared.dll
+C:\Users\Tejasree.Pula\Downloads\JS assignments\.vscode\Q&A_Portal\Backend\shared\obj\Debug\net8.0\shared.pdb
+C:\Users\Tejasree.Pula\Downloads\JS assignments\.vscode\Q&A_Portal\Backend\shared\obj\Debug\net8.0\ref\shared.dll
+C:\Users\Tejasree.Pula\Downloads\JS assignments\.vscode\Q&A_Portal - Copy\Backend\shared\bin\Debug\net8.0\shared.deps.json
+C:\Users\Tejasree.Pula\Downloads\JS assignments\.vscode\Q&A_Portal - Copy\Backend\shared\bin\Debug\net8.0\shared.dll
+C:\Users\Tejasree.Pula\Downloads\JS assignments\.vscode\Q&A_Portal - Copy\Backend\shared\bin\Debug\net8.0\shared.pdb
+C:\Users\Tejasree.Pula\Downloads\JS assignments\.vscode\Q&A_Portal - Copy\Backend\shared\obj\Debug\net8.0\shared.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Tejasree.Pula\Downloads\JS assignments\.vscode\Q&A_Portal - Copy\Backend\shared\obj\Debug\net8.0\shared.AssemblyInfoInputs.cache
+C:\Users\Tejasree.Pula\Downloads\JS assignments\.vscode\Q&A_Portal - Copy\Backend\shared\obj\Debug\net8.0\shared.AssemblyInfo.cs
+C:\Users\Tejasree.Pula\Downloads\JS assignments\.vscode\Q&A_Portal - Copy\Backend\shared\obj\Debug\net8.0\shared.csproj.CoreCompileInputs.cache
+C:\Users\Tejasree.Pula\Downloads\JS assignments\.vscode\Q&A_Portal - Copy\Backend\shared\obj\Debug\net8.0\shared.dll
+C:\Users\Tejasree.Pula\Downloads\JS assignments\.vscode\Q&A_Portal - Copy\Backend\shared\obj\Debug\net8.0\refint\shared.dll
+C:\Users\Tejasree.Pula\Downloads\JS assignments\.vscode\Q&A_Portal - Copy\Backend\shared\obj\Debug\net8.0\shared.pdb
+C:\Users\Tejasree.Pula\Downloads\JS assignments\.vscode\Q&A_Portal - Copy\Backend\shared\obj\Debug\net8.0\ref\shared.dll
+C:\Users\Tejasree.Pula\Downloads\JS assignments\.vscode\Q&A_Portal - Copy - Copy\Backend\shared\bin\Debug\net8.0\shared.deps.json
+C:\Users\Tejasree.Pula\Downloads\JS assignments\.vscode\Q&A_Portal - Copy - Copy\Backend\shared\bin\Debug\net8.0\shared.dll
+C:\Users\Tejasree.Pula\Downloads\JS assignments\.vscode\Q&A_Portal - Copy - Copy\Backend\shared\bin\Debug\net8.0\shared.pdb
+C:\Users\Tejasree.Pula\Downloads\JS assignments\.vscode\Q&A_Portal - Copy - Copy\Backend\shared\obj\Debug\net8.0\shared.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Tejasree.Pula\Downloads\JS assignments\.vscode\Q&A_Portal - Copy - Copy\Backend\shared\obj\Debug\net8.0\shared.AssemblyInfoInputs.cache
+C:\Users\Tejasree.Pula\Downloads\JS assignments\.vscode\Q&A_Portal - Copy - Copy\Backend\shared\obj\Debug\net8.0\shared.AssemblyInfo.cs
+C:\Users\Tejasree.Pula\Downloads\JS assignments\.vscode\Q&A_Portal - Copy - Copy\Backend\shared\obj\Debug\net8.0\shared.csproj.CoreCompileInputs.cache
+C:\Users\Tejasree.Pula\Downloads\JS assignments\.vscode\Q&A_Portal - Copy - Copy\Backend\shared\obj\Debug\net8.0\shared.dll
+C:\Users\Tejasree.Pula\Downloads\JS assignments\.vscode\Q&A_Portal - Copy - Copy\Backend\shared\obj\Debug\net8.0\refint\shared.dll
+C:\Users\Tejasree.Pula\Downloads\JS assignments\.vscode\Q&A_Portal - Copy - Copy\Backend\shared\obj\Debug\net8.0\shared.pdb
+C:\Users\Tejasree.Pula\Downloads\JS assignments\.vscode\Q&A_Portal - Copy - Copy\Backend\shared\obj\Debug\net8.0\ref\shared.dll

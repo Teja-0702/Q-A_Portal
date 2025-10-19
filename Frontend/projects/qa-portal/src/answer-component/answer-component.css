@@ -1,0 +1,64 @@
+.edit-answer{
+    position: absolute;
+    right:1rem;
+}
+.answer-item {
+  background-color: #f9f9f9;
+  border-radius: 6px;
+  padding: 1.25rem;
+  margin-bottom: 1rem;
+  border-left: 4px solid #dfe1e6;
+  position: relative;
+  width:40rem;
+}
+.answer-item:before {
+  position: absolute;
+  top: 12px;
+  left: -10px;
+  font-size: 24px;
+  color: #a0a0a0;
+}
+
+.answer-meta {
+  display: flex;
+  align-items: center;
+  color: #666;
+  font-size: 13px;
+  margin-bottom: 0.75rem;
+}
+
+.answer-meta .answer-author {
+  font-weight: 600;
+  margin-right: 0.5rem;
+}
+
+.answer-meta .answer-date {
+  margin-left: 0.5rem;
+}
+
+.answer-content {
+  font-size: 15px;
+  line-height: 1.7;
+  color: #333;
+  margin-bottom: 1rem;
+}
+
+.answer-actions {
+  display: flex;
+  gap: 1.5rem;
+  font-size: 13px;
+}
+
+.answer-actions button {
+  background: none;
+  border: none;
+  color: #555;
+  cursor: pointer;
+  padding: 0;
+  font-family: inherit;
+  text-align: left;
+}
+
+.answer-actions button:hover {
+  color: #0066cc;
+}

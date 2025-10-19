@@ -1,0 +1,51 @@
+C:\Users\Tejasree.Pula\Downloads\JS assignments\.vscode\Q&A_Portal\Backend\Backend.Data\bin\Debug\net8.0\Backend.Data.deps.json
+C:\Users\Tejasree.Pula\Downloads\JS assignments\.vscode\Q&A_Portal\Backend\Backend.Data\bin\Debug\net8.0\Backend.Data.dll
+C:\Users\Tejasree.Pula\Downloads\JS assignments\.vscode\Q&A_Portal\Backend\Backend.Data\bin\Debug\net8.0\Backend.Data.pdb
+C:\Users\Tejasree.Pula\Downloads\JS assignments\.vscode\Q&A_Portal\Backend\Backend.Data\bin\Debug\net8.0\shared.dll
+C:\Users\Tejasree.Pula\Downloads\JS assignments\.vscode\Q&A_Portal\Backend\Backend.Data\bin\Debug\net8.0\shared.pdb
+C:\Users\Tejasree.Pula\Downloads\JS assignments\.vscode\Q&A_Portal\Backend\Backend.Data\obj\Debug\net8.0\Backend.Data.csproj.AssemblyReference.cache
+C:\Users\Tejasree.Pula\Downloads\JS assignments\.vscode\Q&A_Portal\Backend\Backend.Data\obj\Debug\net8.0\Backend.Data.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Tejasree.Pula\Downloads\JS assignments\.vscode\Q&A_Portal\Backend\Backend.Data\obj\Debug\net8.0\Backend.Data.AssemblyInfoInputs.cache
+C:\Users\Tejasree.Pula\Downloads\JS assignments\.vscode\Q&A_Portal\Backend\Backend.Data\obj\Debug\net8.0\Backend.Data.AssemblyInfo.cs
+C:\Users\Tejasree.Pula\Downloads\JS assignments\.vscode\Q&A_Portal\Backend\Backend.Data\obj\Debug\net8.0\Backend.Data.csproj.CoreCompileInputs.cache
+C:\Users\Tejasree.Pula\Downloads\JS assignments\.vscode\Q&A_Portal\Backend\Backend.Data\obj\Debug\net8.0\Backend..720CCBBD.Up2Date
+C:\Users\Tejasree.Pula\Downloads\JS assignments\.vscode\Q&A_Portal\Backend\Backend.Data\obj\Debug\net8.0\Backend.Data.dll
+C:\Users\Tejasree.Pula\Downloads\JS assignments\.vscode\Q&A_Portal\Backend\Backend.Data\obj\Debug\net8.0\refint\Backend.Data.dll
+C:\Users\Tejasree.Pula\Downloads\JS assignments\.vscode\Q&A_Portal\Backend\Backend.Data\obj\Debug\net8.0\Backend.Data.pdb
+C:\Users\Tejasree.Pula\Downloads\JS assignments\.vscode\Q&A_Portal\Backend\Backend.Data\obj\Debug\net8.0\ref\Backend.Data.dll
+C:\Users\Tejasree.Pula\Downloads\JS assignments\.vscode\Q&A_Portal\Backend\Backend.Data\bin\Debug\net8.0\Backend.Data.runtimeconfig.json
+C:\Users\Tejasree.Pula\Downloads\JS assignments\.vscode\Q&A_Portal\Backend\Backend.Data\obj\Debug\net8.0\Backend.Data.genruntimeconfig.cache
+C:\Users\Tejasree.Pula\Downloads\JS assignments\.vscode\Q&A_Portal - Copy\Backend\Backend.Data\bin\Debug\net8.0\Backend.Data.deps.json
+C:\Users\Tejasree.Pula\Downloads\JS assignments\.vscode\Q&A_Portal - Copy\Backend\Backend.Data\bin\Debug\net8.0\Backend.Data.runtimeconfig.json
+C:\Users\Tejasree.Pula\Downloads\JS assignments\.vscode\Q&A_Portal - Copy\Backend\Backend.Data\bin\Debug\net8.0\Backend.Data.dll
+C:\Users\Tejasree.Pula\Downloads\JS assignments\.vscode\Q&A_Portal - Copy\Backend\Backend.Data\bin\Debug\net8.0\Backend.Data.pdb
+C:\Users\Tejasree.Pula\Downloads\JS assignments\.vscode\Q&A_Portal - Copy\Backend\Backend.Data\bin\Debug\net8.0\shared.dll
+C:\Users\Tejasree.Pula\Downloads\JS assignments\.vscode\Q&A_Portal - Copy\Backend\Backend.Data\bin\Debug\net8.0\shared.pdb
+C:\Users\Tejasree.Pula\Downloads\JS assignments\.vscode\Q&A_Portal - Copy\Backend\Backend.Data\obj\Debug\net8.0\Backend.Data.csproj.AssemblyReference.cache
+C:\Users\Tejasree.Pula\Downloads\JS assignments\.vscode\Q&A_Portal - Copy\Backend\Backend.Data\obj\Debug\net8.0\Backend.Data.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Tejasree.Pula\Downloads\JS assignments\.vscode\Q&A_Portal - Copy\Backend\Backend.Data\obj\Debug\net8.0\Backend.Data.AssemblyInfoInputs.cache
+C:\Users\Tejasree.Pula\Downloads\JS assignments\.vscode\Q&A_Portal - Copy\Backend\Backend.Data\obj\Debug\net8.0\Backend.Data.AssemblyInfo.cs
+C:\Users\Tejasree.Pula\Downloads\JS assignments\.vscode\Q&A_Portal - Copy\Backend\Backend.Data\obj\Debug\net8.0\Backend.Data.csproj.CoreCompileInputs.cache
+C:\Users\Tejasree.Pula\Downloads\JS assignments\.vscode\Q&A_Portal - Copy\Backend\Backend.Data\obj\Debug\net8.0\Backend..720CCBBD.Up2Date
+C:\Users\Tejasree.Pula\Downloads\JS assignments\.vscode\Q&A_Portal - Copy\Backend\Backend.Data\obj\Debug\net8.0\Backend.Data.dll
+C:\Users\Tejasree.Pula\Downloads\JS assignments\.vscode\Q&A_Portal - Copy\Backend\Backend.Data\obj\Debug\net8.0\refint\Backend.Data.dll
+C:\Users\Tejasree.Pula\Downloads\JS assignments\.vscode\Q&A_Portal - Copy\Backend\Backend.Data\obj\Debug\net8.0\Backend.Data.pdb
+C:\Users\Tejasree.Pula\Downloads\JS assignments\.vscode\Q&A_Portal - Copy\Backend\Backend.Data\obj\Debug\net8.0\Backend.Data.genruntimeconfig.cache
+C:\Users\Tejasree.Pula\Downloads\JS assignments\.vscode\Q&A_Portal - Copy\Backend\Backend.Data\obj\Debug\net8.0\ref\Backend.Data.dll
+C:\Users\Tejasree.Pula\Downloads\JS assignments\.vscode\Q&A_Portal - Copy - Copy\Backend\Backend.Data\bin\Debug\net8.0\Backend.Data.deps.json
+C:\Users\Tejasree.Pula\Downloads\JS assignments\.vscode\Q&A_Portal - Copy - Copy\Backend\Backend.Data\bin\Debug\net8.0\Backend.Data.runtimeconfig.json
+C:\Users\Tejasree.Pula\Downloads\JS assignments\.vscode\Q&A_Portal - Copy - Copy\Backend\Backend.Data\bin\Debug\net8.0\Backend.Data.dll
+C:\Users\Tejasree.Pula\Downloads\JS assignments\.vscode\Q&A_Portal - Copy - Copy\Backend\Backend.Data\bin\Debug\net8.0\Backend.Data.pdb
+C:\Users\Tejasree.Pula\Downloads\JS assignments\.vscode\Q&A_Portal - Copy - Copy\Backend\Backend.Data\bin\Debug\net8.0\shared.dll
+C:\Users\Tejasree.Pula\Downloads\JS assignments\.vscode\Q&A_Portal - Copy - Copy\Backend\Backend.Data\bin\Debug\net8.0\shared.pdb
+C:\Users\Tejasree.Pula\Downloads\JS assignments\.vscode\Q&A_Portal - Copy - Copy\Backend\Backend.Data\obj\Debug\net8.0\Backend.Data.csproj.AssemblyReference.cache
+C:\Users\Tejasree.Pula\Downloads\JS assignments\.vscode\Q&A_Portal - Copy - Copy\Backend\Backend.Data\obj\Debug\net8.0\Backend.Data.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Tejasree.Pula\Downloads\JS assignments\.vscode\Q&A_Portal - Copy - Copy\Backend\Backend.Data\obj\Debug\net8.0\Backend.Data.AssemblyInfoInputs.cache
+C:\Users\Tejasree.Pula\Downloads\JS assignments\.vscode\Q&A_Portal - Copy - Copy\Backend\Backend.Data\obj\Debug\net8.0\Backend.Data.AssemblyInfo.cs
+C:\Users\Tejasree.Pula\Downloads\JS assignments\.vscode\Q&A_Portal - Copy - Copy\Backend\Backend.Data\obj\Debug\net8.0\Backend.Data.csproj.CoreCompileInputs.cache
+C:\Users\Tejasree.Pula\Downloads\JS assignments\.vscode\Q&A_Portal - Copy - Copy\Backend\Backend.Data\obj\Debug\net8.0\Backend..720CCBBD.Up2Date
+C:\Users\Tejasree.Pula\Downloads\JS assignments\.vscode\Q&A_Portal - Copy - Copy\Backend\Backend.Data\obj\Debug\net8.0\Backend.Data.dll
+C:\Users\Tejasree.Pula\Downloads\JS assignments\.vscode\Q&A_Portal - Copy - Copy\Backend\Backend.Data\obj\Debug\net8.0\refint\Backend.Data.dll
+C:\Users\Tejasree.Pula\Downloads\JS assignments\.vscode\Q&A_Portal - Copy - Copy\Backend\Backend.Data\obj\Debug\net8.0\Backend.Data.pdb
+C:\Users\Tejasree.Pula\Downloads\JS assignments\.vscode\Q&A_Portal - Copy - Copy\Backend\Backend.Data\obj\Debug\net8.0\Backend.Data.genruntimeconfig.cache
+C:\Users\Tejasree.Pula\Downloads\JS assignments\.vscode\Q&A_Portal - Copy - Copy\Backend\Backend.Data\obj\Debug\net8.0\ref\Backend.Data.dll
